@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: java-order-export
+expected_outcome: |
+  The report finds the two repository calls per order (2n + 1 queries or similar, N+1), the List.contains lookups, the
+  String += that copies the CSV, and the Pattern.compile in the loop. It treats statusLabels() as no action.
+context:
+  scaffold_script: place-files.sh

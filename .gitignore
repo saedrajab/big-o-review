@@ -1,0 +1,4 @@
+__pycache__/
+.DS_Store
+/evals/results/
+big-o-reports/

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Big O review"
+  short_description: "Finds what makes code slow as data grows, with evidence and a Markdown report"
+  default_prompt: "Review the time complexity of the uncommitted changes."
+policy:
+  allow_implicit_invocation: false

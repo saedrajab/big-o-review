@@ -1,0 +1,14 @@
+{
+  "name": "big-o-review",
+  "description": "Finds what makes code slow as data grows, with evidence and a Markdown report",
+  "owner": {
+    "name": "Saed Rajab"
+  },
+  "plugins": [
+    {
+      "name": "big-o-review",
+      "source": "./",
+      "description": "Finds what makes code slow as data grows, with evidence and a Markdown report"
+    }
+  ]
+}

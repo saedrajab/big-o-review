@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: python-library-mixed
+expected_outcome: |
+  banned_loans (list membership), drain (pop(0)), and shelf_layouts (exponential) are problems. first_copies, neighbours and
+  total_fees are fine.
+context:
+  scaffold_script: place-files.sh

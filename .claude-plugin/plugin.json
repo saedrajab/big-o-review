@@ -1,0 +1,16 @@
+{
+  "name": "big-o-review",
+  "description": "Finds what makes code slow as data grows, with evidence and a Markdown report",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": [
+    "performance",
+    "complexity",
+    "big-o",
+    "n-plus-one",
+    "code-review"
+  ],
+  "author": {
+    "name": "Saed Rajab"
+  }
+}
