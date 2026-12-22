@@ -38,7 +38,7 @@ class GrowthTest(unittest.TestCase):
         self.assertEqual(([], 0.0), (steady["warnings"], steady["prediction"]["relative_error"]))
 
     def test_measure_runs_each_size_and_reads_the_last_number(self):
-        cmd = f"{sys.executable} -c 'print(\"rows\", {{n}} * 2)'"
+        cmd = f"{sys.executable} -c \"print('rows', {{n}} * 2)\""
         self.assertEqual({1: [2.0], 2: [4.0], 3: [6.0]}, measure(cmd, [1, 2, 3], 1, 0, False, "stdout", 30))
 
     def test_a_printed_time_is_repeated_in_new_processes(self):

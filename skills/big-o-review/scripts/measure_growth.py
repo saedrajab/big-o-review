@@ -49,7 +49,8 @@ MIN_TOTAL_SECONDS = 0.05
 
 def run_once(cmd: str, n: int, use_shell: bool, metric: str, timeout: float) -> float:
     command = cmd.replace("{n}", str(n))
-    args = command if use_shell else shlex.split(command)
+    # Windows parses the command string itself. shlex would remove the backslashes from its paths.
+    args = command if use_shell or sys.platform == "win32" else shlex.split(command)
     start = time.perf_counter()
     proc = subprocess.run(args, shell=use_shell, capture_output=True, text=True, timeout=timeout)
     elapsed = time.perf_counter() - start
